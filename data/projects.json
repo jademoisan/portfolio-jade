@@ -1,0 +1,161 @@
+{
+  "projects": [
+    {
+      "id": "repeuple",
+      "title": "Repeuplé",
+      "category": "storyboard",
+      "description": "Décors et ambiances pour le projet Repeuplé.",
+      "vimeoUrl": "https://player.vimeo.com/video/1217120888",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388602/repeuple-cover.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388903/repeuple-01.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388903/repeuple-02.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388902/repeuple-03.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388901/repeuple-04.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388902/repeuple-05.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388903/repeuple-06.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388267/repeuple-07.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388266/repeuple-08.jpg",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388266/repeuple-09.jpg",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388904/repeuple-10.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772389129/repeuple-11.png"
+      ]
+    },
+    {
+      "id": "city-bug",
+      "title": "City Bug",
+      "category": "decor",
+      "description": "Découpage technique, recherche de cadrages et animatique pour le court-métrage City Bug.",
+      "vimeoUrl": "https://player.vimeo.com/video/1217123987",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388268/citybug-cover.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786396539/citybug-01.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786396539/citybug-02.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786396539/citybug-03.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786396540/citybug-04.png"
+      ]
+    },
+    {
+      "id": "hors-jeu",
+      "title": "Hors jeu",
+      "category": "decor",
+      "description": "Planches storyboard et recherche de mise en scène pour Hors jeu.",
+      "vimeoUrl": "https://player.vimeo.com/video/1217128169",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397471/horsjeu-01.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397471/horsjeu-01.png"
+      ]
+    },
+    {
+      "id": "decollage-de-nos-souvenirs",
+      "title": "Décollage de nos souvenirs",
+      "category": "storyboard",
+      "description": "Découpage technique, recherche de cadrages et animatique pour Décollage de nos souvenirs.",
+      "vimeoUrl": "https://player.vimeo.com/video/1217124817",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397214/decollage-cover.png",
+      "mediaList": []
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein",
+      "category": "decor",
+      "description": "Recherches de décors, valeurs de gris et layouts originaux inspirés de l'univers de Frankenstein. Réalisé sur Photoshop / Toon Boom.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397590/frankenstein-cover.jpg",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397587/frankenstein-01.jpg",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397586/frankenstein-02.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397585/frankenstein-03.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397588/frankenstein-04.png"
+      ]
+    },
+    {
+      "id": "flapacha",
+      "title": "Flapacha",
+      "category": "decor",
+      "description": "Recherches et études de décors.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397059/flapacha-cover.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397058/flapacha-01.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397057/flapacha-02.png",
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397057/flapacha-03.png"
+      ]
+    },
+    {
+      "id": "deux-voisins",
+      "title": "Deux voisins",
+      "category": "decor",
+      "description": "Storyboard et recherche de mise en scène pour Deux voisins.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397167/voisins-cover.jpg",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397166/voisins-01.jpg"
+      ]
+    },
+    {
+      "id": "jour-de-fete",
+      "title": "Jour de fête",
+      "category": "decor",
+      "description": "Composition et décors pour séquence animée.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1786397661/jourdefete-cover.png",
+      "mediaList": []
+    },
+    {
+      "id": "la-laine-sur-le-dos",
+      "title": "La laine sur le dos",
+      "category": "storyboard",
+      "description": "Storyboard et recherche de mise en scène pour La laine sur le dos.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388267/lalainesurledos-cover.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388269/lalainesurledos-01.png"
+      ]
+    },
+    {
+      "id": "crepuscule",
+      "title": "Crépuscule d'un collier",
+      "category": "en-cours",
+      "description": "Layouts de nuit et ambiance lumineuse pour un projet en cours de production.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772389129/Keyshot3_qdprjn.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772389129/Keyshot3_qdprjn.png"
+      ]
+    },
+    {
+      "id": "autre-lumiere",
+      "title": "Étude de lumière",
+      "category": "en-cours",
+      "description": "Exploration des contrastes et des ambiances nocturnes.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772389129/Keyshot3_qdprjn.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772389129/Keyshot3_qdprjn.png"
+      ]
+    },
+    {
+      "id": "autre-textures",
+      "title": "Textures & Matières",
+      "category": "en-cours",
+      "description": "Recherches graphiques sur les matières et les surfaces.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388266/2AB-N__20_w9cto3_twlchq.png",
+      "mediaList": [
+        "https://res.cloudinary.com/du9ccy6mz/image/upload/v1772388266/2AB-N__20_w9cto3_twlchq.png"
+      ]
+    },
+    {
+      "id": "autre-croquis",
+      "title": "Carnet de croquis",
+      "category": "en-cours",
+      "description": "Série de croquis et tests visuels en volume et en valeurs.",
+      "vimeoUrl": "",
+      "coverUrl": "https://res.cloudinary.com/dtz4m4xkr/image/upload/v1772390193/2B_MOISAN_JADE_mitwah.jpg",
+      "mediaList": [
+        "https://res.cloudinary.com/dtz4m4xkr/image/upload/v1772390193/2B_MOISAN_JADE_mitwah.jpg"
+      ]
+    }
+  ]
+}

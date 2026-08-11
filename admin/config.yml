@@ -1,0 +1,111 @@
+# Decap CMS — Portfolio Jade Moisan
+# Documentation : https://decapcms.org/docs/
+#
+# Avant mise en production :
+# 1. Remplacer repo par votre dépôt GitHub (owner/nom-du-repo)
+# 2. Activer Netlify Identity + Git Gateway OU GitHub OAuth
+# 3. Configurer la clé API Cloudinary (variable d'environnement CLOUDINARY_API_SECRET côté hébergeur)
+
+local_backend: true
+
+backend:
+  name: git-gateway
+  branch: main
+
+# Alternative GitHub direct (sans Netlify) :
+# backend:
+#   name: github
+#   repo: owner/jade-moisan-portfolio
+#   branch: main
+
+media_folder: uploads
+public_folder: /uploads
+
+media_library:
+  name: cloudinary
+  config:
+    cloud_name: du9ccy6mz
+    api_key: YOUR_CLOUDINARY_API_KEY
+    multiple: true
+
+site_url: https://votre-domaine.com
+display_url: https://votre-domaine.com
+logo_url: /favicon.svg
+
+locale: fr
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: portfolio
+    label: Portfolio
+    files:
+      - name: projects
+        label: Projets
+        file: data/projects.json
+        format: json
+        fields:
+          - label: Projets
+            name: projects
+            label_singular: Projet
+            widget: list
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - label: Titre
+                name: title
+                widget: string
+
+              - label: Identifiant unique
+                name: id
+                widget: string
+                hint: "Slug en minuscules avec tirets (ex. city-bug). Ne pas modifier après publication."
+                pattern:
+                  - "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  - "Utilisez uniquement des minuscules, chiffres et tirets."
+
+              - label: Catégorie
+                name: category
+                widget: select
+                options:
+                  - { label: "Storyboard", value: "storyboard" }
+                  - { label: "Layout / BG / Décors", value: "decor" }
+                  - { label: "En cours", value: "en-cours" }
+
+              - label: Description
+                name: description
+                widget: text
+                required: false
+
+              - label: URL Vimeo (optionnel)
+                name: vimeoUrl
+                widget: string
+                required: false
+                hint: "Ex. https://player.vimeo.com/video/1217120888"
+
+              - label: Image de couverture
+                name: coverUrl
+                widget: image
+                required: false
+                media_library:
+                  name: cloudinary
+                  config:
+                    cloud_name: du9ccy6mz
+                    api_key: YOUR_CLOUDINARY_API_KEY
+
+              - label: Galerie (mediaList)
+                name: mediaList
+                widget: list
+                required: false
+                label_singular: Image
+                summary: "{{fields.image}}"
+                field:
+                  label: Image
+                  name: image
+                  widget: image
+                  media_library:
+                    name: cloudinary
+                    config:
+                      cloud_name: du9ccy6mz
+                      api_key: YOUR_CLOUDINARY_API_KEY
